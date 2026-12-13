@@ -1,0 +1,16 @@
+{
+  "name": "Thota Sathwika | AIML & Intelligent Systems Portfolio",
+  "short_name": "Sathwika",
+  "description": "Personal portfolio of Thota Sathwika — AIML & Data Science Enthusiast and Aspiring Intelligent Systems Engineer.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#04050c",
+  "theme_color": "#04050c",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
